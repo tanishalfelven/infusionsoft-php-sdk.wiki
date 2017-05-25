@@ -1,8 +1,8 @@
 # Beginning to load data from Infusionsoft
 
-Loading data from Infusionsoft is simple once you have [initialized and setup the sdk,](README.md) but, where to begin?
+Loading data from Infusionsoft is simple once you have [initialized and setup the sdk,](../../blob/master/infusionsoft-php-sdk/README.md) but, where to begin?
 
-## Loading a [Contact](../../blob/master/infusionsoft-php-sdk/blob/master/Infusionsoft/Generated/Contact.php)
+## Loading a [Contact](../blob/master/infusionsoft-php-sdk/blob/master/Infusionsoft/Generated/Contact.php)
 
 Contacts are one of the many different objects available to load. Almost all loaded data will be an instance of `Infusionsoft_Base` making loading consistent by object ID. Every data load should be surrounded by a try/catch to ensure minimal losses of data throughout your own programs.
 
