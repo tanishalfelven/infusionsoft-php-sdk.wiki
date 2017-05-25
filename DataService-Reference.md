@@ -8,6 +8,7 @@ DataService::ping();
 ```
 
 ### [addCustomField](../blob/master/Infusionsoft/DataService.php#L9)
+Add a custom field to the given Object Type. Warning: This method does not allow for Tab/Header settings, and will drop the new custom field in a random location.
 
 ```php
 addCustomField(Infusionsoft_Base &$object, string $displayName, Type $dataType, $groupId);
