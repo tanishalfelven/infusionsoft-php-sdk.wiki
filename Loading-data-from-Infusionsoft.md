@@ -1,6 +1,6 @@
 # Beginning to load data from Infusionsoft
 
-Loading data from Infusionsoft is simple once you have [initialized and setup the sdk,](../../blob/master/infusionsoft-php-sdk/README.md) but, where to begin?
+Loading data from Infusionsoft is simple once you have [initialized and setup the sdk,](/blob/master/infusionsoft-php-sdk/README.md) but, where to begin?
 
 ## Loading a [Contact](../blob/master/infusionsoft-php-sdk/blob/master/Infusionsoft/Generated/Contact.php)
 
