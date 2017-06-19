@@ -30,6 +30,8 @@ findByField(Infusionsoft_Base $object, string $field, $value);
 
 ### [query](../blob/master/Infusionsoft/DataService.php#L25)
 
+This is the most common way to query for data, as it is so versatile. Using the given parameters any piece of data from Infusionsoft should be able to queried for. [Here](https://developer.infusionsoft.com/docs/table-schema/) you can find a reference of all Infusionsoft_Base objects (Each table is represented in the SDK as a subclass of Infusionsoft_Base) along with field references to each object.
+
 ```php
 query(Infusionsoft_Base $object, array $queryData);
 // Query data is structured as an associative array
