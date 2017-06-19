@@ -44,3 +44,14 @@ $contact->id; // Note that any field will work here, including custom fields spe
 $contact->FirstName;
 $tagIds = explode(',', $contact->Groups); // This will create an array of all of the tag (group) ids
 ```
+
+### Loading all Contacts with a given tag
+
+In Infusionsoft, Tags (originally Group), are a good way to organize objects. To quickly pull all contacts with a common tag we could potentially use the [findByField](https://github.com/tanishalfelven/infusionsoft-php-sdk/wiki/DataService-Reference#findbyfield) - but the problem with this is that tags are stored in Infusionsoft as a string - if you try to use this method then it will get all contacts with ONLY the given tag. If they have another tag, this method will fail because the string is actually an array, delimited by commas. To get past this, we can use the `Infusionsoft_ContactGroupAssign`.
+
+#### Example
+```php
+$tagId = 5;
+$tagAssignedContacts = Infusionsoft_DataService::query(new Infusionsoft_ContactGroupAssign(), array('GroupId' => $tagId));
+// $tagAssignedContacts now has a reference to all Contacts with the given $tagId
+```
