@@ -20,3 +20,21 @@ Delete the data. Be careful with this, as the object containing this data's data
 ```php
 delete(Infusionsoft_Base &$object, int $id);
 ```
+
+### [findByField](../blob/master/Infusionsoft/DataService.php#L36)
+Find Infusionsoft Objects by a given field.
+
+```php
+findByField(Infusionsoft_Base $object, string $field, $value);
+```
+
+### [query](../blob/master/Infusionsoft/DataService.php#L25)
+
+```php
+query(Infusionsoft_Base $object, array $queryData);
+// Query data is structured as an associative array
+$queryData = array(
+    'FirstName' => 'tanishalfelven',
+    'Email'     => 'halfelven@test.com',
+);
+```
