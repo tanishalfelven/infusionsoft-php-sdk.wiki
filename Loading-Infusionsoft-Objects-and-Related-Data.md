@@ -42,5 +42,5 @@ So, we've loaded our contact but how do we use it? Well to begin, all contact da
 ```php
 $contact->id; // Note that any field will work here, including custom fields specific to your application!
 $contact->FirstName;
-$contact->Groups;
+$tagIds = explod(',', $contact->Groups); // This will create an array of all of the tag (group) ids
 ```
