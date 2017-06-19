@@ -40,7 +40,7 @@ So, we've loaded our contact but how do we use it? Well to begin, all contact da
 
 #### Example
 ```php
-$contact->id;
+$contact->id; // Note that any field will work here, including custom fields specific to your application!
 $contact->FirstName;
 $contact->Groups;
 ```
