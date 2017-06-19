@@ -32,3 +32,15 @@ $contacts = DataService::queryWithOrderBy(new $Infusionsoft_Contact, array('Firs
 <?php } ?>
 ```
 
+### Loading a Contacts Data
+
+So, we've loaded our contact but how do we use it? Well to begin, all contact data can now be referenced directly through our object! 
+
+[Check out a reference of all Infusionsoft fields.](https://developer.infusionsoft.com/docs/table-schema/) (Click the table to expand all of the objects fields.)
+
+#### Example
+```php
+$contact->id;
+$contact->FirstName;
+$contact->Groups;
+```
