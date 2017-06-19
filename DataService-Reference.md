@@ -4,7 +4,7 @@ The `DataService` class is used as a way to quickly load and edit data. It provi
 
 ```php
 DataService::ping();
-// => return true or FALSE if our current connection settings respond correctly.
+// => return true or false if our current connection settings respond correctly.
 ```
 
 ### [addCustomField](../blob/master/Infusionsoft/DataService.php#L9)
@@ -26,6 +26,7 @@ Find Infusionsoft Objects by a given field.
 
 ```php
 findByField(Infusionsoft_Base $object, string $field, $value);
+// => return an array of objects with the given field and value.
 ```
 
 ### [query](../blob/master/Infusionsoft/DataService.php#L117)
@@ -34,6 +35,7 @@ This is the most common way to query for data, as it is so versatile. Using the 
 
 ```php
 query(Infusionsoft_Base $object, array $queryData);
+// => return an object that represents the Infusionsoft record queried for
 // Query data is structured as an associative array
 $queryData = array(
     'FirstName' => 'tanishalfelven',
