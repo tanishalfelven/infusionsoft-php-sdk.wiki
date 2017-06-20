@@ -22,7 +22,7 @@ DataService::query(Infusionsoft_Base $object, Array $queryData, int $limit = 100
 // Find all Contacts with first name 'Jon' in Controller.php
 $contacts = DataService::query(new $Infusionsoft_Contact, array('FirstName' => 'Jon'));
 // We could also optionally order our data by using the queryWithOrderBy
-$contacts = DataService::queryWithOrderBy(new $Infusionsoft_Contact, array('FirstName' => 'Jon'), array('DateCreated' => 'DESC'));
+$contacts = DataService::queryWithOrderBy(new $Infusionsoft_Contact, array('FirstName' => 'Jon'), 'DateCreated', false);
 
 // Inside of view.php we can display all of the contact names with something like
 <?php foreach ($contacts as $contact) { ?>
